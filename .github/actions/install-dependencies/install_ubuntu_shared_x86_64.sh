@@ -1,1 +1,0 @@
-install_ubuntu_shared.sh
