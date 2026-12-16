@@ -296,11 +296,6 @@ bool mumble_fetchPositionalData(float *avatarPos, float *avatarDir, float *avata
 		return false;
 	}
 
-	/* Players with a different context string do not share positional
-	 * audio. By setting a context string here, we ensure that players in
-	 * game don't hear players in a menu as being at the zero world
-	 * position. Similarly, players in a menu/lobby don't hear players in
-	 * the game at their game positions. */
 	*contextPtr = "tearing it down with your buddies";
 
 	const Vec3 playerFw = teardown_forward(player.rotation);
