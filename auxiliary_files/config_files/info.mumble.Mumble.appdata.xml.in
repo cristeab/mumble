@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Copyright 2019-@MUMBLE_BUILD_YEAR@ The Mumble Developers -->
 <component type="desktop-application">
 	<id>info.mumble.Mumble</id>
 	<name>Mumble</name>

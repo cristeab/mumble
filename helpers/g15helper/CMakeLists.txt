@@ -1,8 +1,3 @@
-# Copyright The Mumble Developers. All rights reserved.
-# Use of this source code is governed by a BSD-style license
-# that can be found in the LICENSE file at the root of the
-# Mumble source tree or at <https://www.mumble.info/LICENSE>.
-
 option(g15-emulator "Build the g15helper executable in emulator mode. This will cause an emulated G15 window to appear on screen. Allows the use of Mumble's G15 support without owning the physical hardware." OFF)
 
 set(G15HELPER_RC "${CMAKE_CURRENT_BINARY_DIR}/g15helper.rc")
